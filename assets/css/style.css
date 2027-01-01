@@ -1,0 +1,121 @@
+:root {
+    --gold-primary: #b8860b;
+    --gold-light: #f6e7c1;
+    --gold-dark: #8b6508;
+    --royal-dark: #161c24;
+    --royal-sidebar: #1e2631;
+    --bg-body: #f5f6f8;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+
+html[dir="rtl"] body {
+    font-family: 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.75;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: var(--royal-sidebar);
+    color: #e9ecef;
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.sidebar .brand {
+    background: var(--royal-dark);
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.sidebar .brand-title {
+    color: #ffd700;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 0.65rem 1.15rem;
+    border-radius: 6px;
+    margin: 2px 10px;
+    font-size: 0.93rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.15s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(184, 134, 11, 0.22);
+    color: #ffd700;
+}
+
+.topbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.65rem 1.25rem;
+}
+
+.rate-pill {
+    background: var(--gold-light);
+    color: #5c4300;
+    border: 1px solid #e5c97b;
+    border-radius: 20px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.card-gold {
+    border-top: 3px solid var(--gold-primary);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.btn-gold {
+    background-color: var(--gold-primary);
+    border-color: var(--gold-primary);
+    color: #fff;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-dark);
+    border-color: var(--gold-dark);
+    color: #fff;
+}
+
+.tmr-badge {
+    font-size: 0.78rem;
+    background: #eef2f6;
+    color: #334155;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        display: none;
+    }
+    .sidebar.show-mobile {
+        display: block;
+        position: fixed;
+        z-index: 1050;
+        top: 0;
+        bottom: 0;
+    }
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #fff !important;
+    }
+}
